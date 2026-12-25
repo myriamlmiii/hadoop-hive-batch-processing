@@ -1,5 +1,24 @@
 # Hadoop MapReduce & Hive Data Warehousing System
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#hive)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Do more workers change the final word count? Type a short passage. Each mapper builds a local count, then a reducer sums partial counts by token. Inspect the intermediate maps in the run data.
+
+### Run the example locally
+
+I built this standalone JavaScript example to make the project easy to try. It runs on Node.js 20 or newer with no packages, sign-in or external services. The browser and command line use the same calculation.
+
+```sh
+node demo/hive.js '["sun grid sun power grid sun", 2]'
+node --test demo/hive.test.cjs
+```
+
+[Implementation](demo/hive.js) · [Tests](demo/hive.test.cjs) · [Example input and output](demo/example.json)
+
+**Original project stack** · Apache Hadoop · Apache Hive
+
+---
+
 A distributed batch processing implementation using Hadoop MapReduce and Apache Hive for large-scale data analytics, featuring HQL queries, data aggregation, and the classic WordCount algorithm on HDFS.
 
 ## 🎯 Project Overview
